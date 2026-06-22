@@ -13,4 +13,4 @@
 
 - 🃏 **[mtg-draft](https://github.com/albertngo1/mtg-draft)** — MTG Arena draft coach: reads your live pack and ranks every pick on real 17Lands win-rate data
 - 🔊 **[wc3-sound-hook](https://github.com/albertngo1/wc3-sound-hook)** — plays a Warcraft III / StarCraft / Hearthstone voice line when Claude Code finishes a turn
-- 🚴 **[garmin-edge-fields](https://github.com/albertngo1/garmin-edge-fields)** — a suite of native-look Connect IQ data fields for Garmin Edge cycling computers (HR time-in-zone, power-to-HR efficiency)
+- 🚴 **[garmin-edge-fields](https://github.com/albertngo1/garmin-edge-fields)** — a suite of native-look Connect IQ data fields for Garmin Edge cycling computers (HR time-in-zone, power zones, aerobic decoupling, carb-burn rate)
