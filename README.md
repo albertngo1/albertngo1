@@ -14,4 +14,4 @@
 - 🃏 **[mtg-draft](https://github.com/albertngo1/mtg-draft)** — MTG Arena draft coach: reads your live pack and ranks every pick on real 17Lands win-rate data
 - 🔊 **[wc3-sound-hook](https://github.com/albertngo1/wc3-sound-hook)** — plays a Warcraft III / StarCraft / Hearthstone voice line when Claude Code finishes a turn
 - 🚴 **[garmin-edge-fields](https://github.com/albertngo1/garmin-edge-fields)** — a suite of native-look Connect IQ data fields for Garmin Edge cycling computers (HR time-in-zone, power zones, aerobic decoupling, carb-burn rate)
-- 🎵 **[album-topography](https://github.com/albertngo1/album-topography)** — fly through an album cover rendered as a 3D sculpture while the track plays, with synced lyrics floating in the air
+- 🫧 **[divvy](https://github.com/albertngo1/divvy)** — a self-growing idea cloud: an autonomous agent riffs weekend-project & game ideas from Hacker News, GitHub & Steam, writes a PRD for each, and maps them as an explorable constellation
