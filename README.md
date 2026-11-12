@@ -1,17 +1,17 @@
-### Hi there 👋
+### Hi, I'm Albert
 
-📍 NYC  |  🗓️ Weekend builder
+I live in NYC and build things on weekends, mostly in Python and TypeScript.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude-000000?logo=anthropic&logoColor=white)
+## Projects
 
-## What I'm building
-
-- 🃏 **[mtg-draft](https://github.com/albertngo1/mtg-draft)** — MTG Arena draft coach: reads your live pack and ranks every pick on real 17Lands win-rate data
-- 🔊 **[wc3-sound-hook](https://github.com/albertngo1/wc3-sound-hook)** — plays a Warcraft III / StarCraft / Hearthstone voice line when Claude Code finishes a turn
-- 🚴 **[garmin-edge-fields](https://github.com/albertngo1/garmin-edge-fields)** — a suite of native-look Connect IQ data fields for Garmin Edge cycling computers (HR time-in-zone, power zones, aerobic decoupling, carb-burn rate)
-- 🫧 **[divvy](https://github.com/albertngo1/divvy)** — a self-growing idea cloud: an autonomous agent riffs weekend-project & game ideas from Hacker News, GitHub & Steam, writes a PRD for each, and maps them as an explorable constellation
+- **[mtg-draft](https://github.com/albertngo1/mtg-draft)**: an MTG Arena draft helper. It reads
+  your current pack and ranks the cards by 17Lands win rates.
+- **[wc3-sound-hook](https://github.com/albertngo1/wc3-sound-hook)**: plays a Warcraft III,
+  StarCraft or Hearthstone voice line when Claude Code finishes a turn.
+- **[garmin-edge-fields](https://github.com/albertngo1/garmin-edge-fields)**: data fields for Garmin
+  Edge bike computers that look like the built-in ones: time in heart-rate or power zone, power-to-heart-rate
+  ratio and drift, and carb burn rate.
+- **[divvy](https://github.com/albertngo1/divvy)**: an agent that turns Hacker News, GitHub, Steam and
+  news headlines into weekend-project and game ideas and writes a short spec for each one.
+- **[night-shift](https://github.com/albertngo1/night-shift)**: design doc for an online co-op
+  hospital horror game.
