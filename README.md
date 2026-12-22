@@ -15,3 +15,6 @@ I live in NYC and build things on weekends, mostly in Python and TypeScript.
   ratio and drift, and carb burn rate.
 - **[divvy](https://github.com/albertngo1/divvy)**: an agent that turns Hacker News, GitHub, Steam and
   news headlines into weekend-project and game ideas and writes a short spec for each one.
+- **[circa-million](https://github.com/albertngo1/circa-million)**: a standings and analysis site for the
+  Circa Sports Million football contest. It reads every entry's weekly picks from Circa's PDFs and grades
+  them against live scores.
